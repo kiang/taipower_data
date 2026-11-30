@@ -632,7 +632,7 @@
         {
             "date": "20261130",
             "formatted_date": "2026-11-30",
-            "events": 14,
+            "events": 15,
             "times": [
                 "190000",
                 "191000",
@@ -647,14 +647,15 @@
                 "204000",
                 "205000",
                 "210000",
-                "211000"
+                "211000",
+                "212000"
             ],
-            "total_generators": 18,
+            "total_generators": 19,
             "unique_generators": [
                 "核二Gas2",
                 "核三Gas1"
             ]
         }
     ],
-    "generated_at": "2026-11-30 21:22:04"
+    "generated_at": "2026-11-30 21:32:04"
 }
