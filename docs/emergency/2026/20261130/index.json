@@ -142,5 +142,12 @@
             "核三Gas1"
         ],
         "count": 1
+    },
+    {
+        "time": "222000",
+        "generators": [
+            "核三Gas1"
+        ],
+        "count": 1
     }
 ]
