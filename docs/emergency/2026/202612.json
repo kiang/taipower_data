@@ -7,7 +7,7 @@
         {
             "date": "20261201",
             "formatted_date": "2026-12-01",
-            "events": 9,
+            "events": 10,
             "times": [
                 "191000",
                 "192000",
@@ -17,13 +17,14 @@
                 "200000",
                 "201000",
                 "202000",
-                "203000"
+                "203000",
+                "204000"
             ],
-            "total_generators": 9,
+            "total_generators": 10,
             "unique_generators": [
                 "核三Gas1"
             ]
         }
     ],
-    "generated_at": "2026-12-01 20:42:04"
+    "generated_at": "2026-12-01 20:52:04"
 }
