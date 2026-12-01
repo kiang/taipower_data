@@ -1,0 +1,21 @@
+{
+    "year_month": "202612",
+    "year": "2026",
+    "month": "12",
+    "total_days": 1,
+    "dates": [
+        {
+            "date": "20261201",
+            "formatted_date": "2026-12-01",
+            "events": 1,
+            "times": [
+                "191000"
+            ],
+            "total_generators": 1,
+            "unique_generators": [
+                "核三Gas1"
+            ]
+        }
+    ],
+    "generated_at": "2026-12-01 19:22:03"
+}
