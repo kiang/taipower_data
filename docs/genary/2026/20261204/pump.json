@@ -1,13 +1,13 @@
 {
     "明潭#1": {
-        "energy_storage_sum": 1456.8,
-        "energy_storage_count": 7,
+        "energy_storage_sum": 1640.1,
+        "energy_storage_count": 8,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "明潭#2": {
-        "energy_storage_sum": 1311.1,
-        "energy_storage_count": 7,
+        "energy_storage_sum": 1467.2,
+        "energy_storage_count": 8,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
