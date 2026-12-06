@@ -1,19 +1,19 @@
 {
     "明潭#1": {
-        "energy_storage_sum": 534.1,
-        "energy_storage_count": 3,
+        "energy_storage_sum": 709,
+        "energy_storage_count": 4,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "明潭#2": {
-        "energy_storage_sum": 441.3,
-        "energy_storage_count": 3,
+        "energy_storage_sum": 588.3,
+        "energy_storage_count": 4,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "明潭#6": {
-        "energy_storage_sum": 442.3,
-        "energy_storage_count": 3,
+        "energy_storage_sum": 586.3,
+        "energy_storage_count": 4,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     }
