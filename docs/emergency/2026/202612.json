@@ -2,7 +2,7 @@
     "year_month": "202612",
     "year": "2026",
     "month": "12",
-    "total_days": 3,
+    "total_days": 4,
     "dates": [
         {
             "date": "20261201",
@@ -108,7 +108,19 @@
             "unique_generators": [
                 "核三Gas1"
             ]
+        },
+        {
+            "date": "20261207",
+            "formatted_date": "2026-12-07",
+            "events": 1,
+            "times": [
+                "174000"
+            ],
+            "total_generators": 1,
+            "unique_generators": [
+                "核三Gas2"
+            ]
         }
     ],
-    "generated_at": "2026-12-03 23:12:04"
+    "generated_at": "2026-12-07 17:52:03"
 }
