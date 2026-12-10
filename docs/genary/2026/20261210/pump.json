@@ -1,7 +1,7 @@
 {
     "明潭#2": {
-        "energy_storage_sum": 1070.7,
-        "energy_storage_count": 6,
+        "energy_storage_sum": 1313.9,
+        "energy_storage_count": 7,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
@@ -12,8 +12,8 @@
         "energy_storage_load_count": 0
     },
     "大觀二#3": {
-        "energy_storage_sum": 3485.9,
-        "energy_storage_count": 21,
+        "energy_storage_sum": 3721.8,
+        "energy_storage_count": 22,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     }
