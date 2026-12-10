@@ -226,7 +226,7 @@
         {
             "date": "20261210",
             "formatted_date": "2026-12-10",
-            "events": 23,
+            "events": 24,
             "times": [
                 "145000",
                 "150000",
@@ -250,14 +250,15 @@
                 "215000",
                 "220000",
                 "221000",
-                "222000"
+                "222000",
+                "223000"
             ],
-            "total_generators": 23,
+            "total_generators": 24,
             "unique_generators": [
                 "核二Gas1",
                 "核三Gas2"
             ]
         }
     ],
-    "generated_at": "2026-12-10 22:32:04"
+    "generated_at": "2026-12-10 22:42:04"
 }
