@@ -1,49 +1,49 @@
 {
     "大觀二#4": {
-        "energy_storage_sum": 7569.9,
-        "energy_storage_count": 43,
+        "energy_storage_sum": 7730.6,
+        "energy_storage_count": 44,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "明潭#1": {
-        "energy_storage_sum": 6180.4,
-        "energy_storage_count": 34,
+        "energy_storage_sum": 6353,
+        "energy_storage_count": 35,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "明潭#2": {
-        "energy_storage_sum": 5732.2,
-        "energy_storage_count": 37,
+        "energy_storage_sum": 5880.9,
+        "energy_storage_count": 38,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "明潭#5": {
-        "energy_storage_sum": 3526.6,
-        "energy_storage_count": 21,
+        "energy_storage_sum": 3668.5,
+        "energy_storage_count": 22,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "電池(註16)": {
-        "energy_storage_sum": 5540.9,
-        "energy_storage_count": 31,
+        "energy_storage_sum": 5927.4,
+        "energy_storage_count": 32,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "大觀二#1": {
-        "energy_storage_sum": 3569.1,
-        "energy_storage_count": 19,
+        "energy_storage_sum": 3747.7,
+        "energy_storage_count": 20,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "明潭#6": {
-        "energy_storage_sum": 3237.8,
-        "energy_storage_count": 19,
+        "energy_storage_sum": 3380.4,
+        "energy_storage_count": 20,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "大觀二#2": {
-        "energy_storage_sum": 2677.4,
-        "energy_storage_count": 15,
+        "energy_storage_sum": 2830,
+        "energy_storage_count": 16,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     }
