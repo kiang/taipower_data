@@ -341,16 +341,17 @@
         {
             "date": "20261216",
             "formatted_date": "2026-12-16",
-            "events": 2,
+            "events": 3,
             "times": [
                 "170000",
-                "171000"
+                "171000",
+                "172000"
             ],
-            "total_generators": 2,
+            "total_generators": 3,
             "unique_generators": [
                 "核三Gas1"
             ]
         }
     ],
-    "generated_at": "2026-12-16 17:22:04"
+    "generated_at": "2026-12-16 17:32:03"
 }
