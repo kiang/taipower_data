@@ -1,31 +1,31 @@
 {
     "明潭#5": {
-        "energy_storage_sum": 7222,
-        "energy_storage_count": 44,
+        "energy_storage_sum": 7400.9,
+        "energy_storage_count": 45,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "電池(註16)": {
-        "energy_storage_sum": 1834.6,
-        "energy_storage_count": 9,
+        "energy_storage_sum": 2170.5,
+        "energy_storage_count": 10,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "大觀二#1": {
-        "energy_storage_sum": 5640.6,
-        "energy_storage_count": 30,
+        "energy_storage_sum": 5862.8,
+        "energy_storage_count": 31,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "大觀二#4": {
-        "energy_storage_sum": 603.7,
-        "energy_storage_count": 5,
+        "energy_storage_sum": 766.8,
+        "energy_storage_count": 6,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
     "明潭#1": {
-        "energy_storage_sum": 935.3,
-        "energy_storage_count": 5,
+        "energy_storage_sum": 1119.3,
+        "energy_storage_count": 6,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     }
