@@ -416,7 +416,7 @@
         {
             "date": "20261221",
             "formatted_date": "2026-12-21",
-            "events": 19,
+            "events": 20,
             "times": [
                 "180000",
                 "181000",
@@ -436,14 +436,15 @@
                 "203000",
                 "204000",
                 "205000",
-                "210000"
+                "210000",
+                "211000"
             ],
-            "total_generators": 20,
+            "total_generators": 21,
             "unique_generators": [
                 "核三Gas2",
                 "台中Gas1&amp;2"
             ]
         }
     ],
-    "generated_at": "2026-12-21 21:12:04"
+    "generated_at": "2026-12-21 21:22:04"
 }
