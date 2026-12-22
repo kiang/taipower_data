@@ -452,7 +452,7 @@
         {
             "date": "20261222",
             "formatted_date": "2026-12-22",
-            "events": 14,
+            "events": 15,
             "times": [
                 "171000",
                 "172000",
@@ -467,14 +467,15 @@
                 "185000",
                 "190000",
                 "191000",
-                "192000"
+                "192000",
+                "193000"
             ],
-            "total_generators": 15,
+            "total_generators": 16,
             "unique_generators": [
                 "核三Gas2",
                 "台中Gas1&amp;2"
             ]
         }
     ],
-    "generated_at": "2026-12-22 19:32:04"
+    "generated_at": "2026-12-22 19:42:03"
 }
