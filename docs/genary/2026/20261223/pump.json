@@ -1,7 +1,7 @@
 {
     "大觀二#3": {
-        "energy_storage_sum": 5298.5,
-        "energy_storage_count": 35,
+        "energy_storage_sum": 5438.8,
+        "energy_storage_count": 36,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
@@ -18,8 +18,8 @@
         "energy_storage_load_count": 0
     },
     "明潭#5": {
-        "energy_storage_sum": 10232.8,
-        "energy_storage_count": 61,
+        "energy_storage_sum": 10377.8,
+        "energy_storage_count": 62,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     },
@@ -42,8 +42,8 @@
         "energy_storage_load_count": 0
     },
     "明潭#3": {
-        "energy_storage_sum": 5727.1,
-        "energy_storage_count": 32,
+        "energy_storage_sum": 5901.7,
+        "energy_storage_count": 33,
         "energy_storage_load_sum": 0,
         "energy_storage_load_count": 0
     }
