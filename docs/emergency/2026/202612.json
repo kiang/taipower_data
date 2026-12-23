@@ -488,7 +488,7 @@
         {
             "date": "20261223",
             "formatted_date": "2026-12-23",
-            "events": 15,
+            "events": 16,
             "times": [
                 "170000",
                 "171000",
@@ -504,13 +504,14 @@
                 "185000",
                 "190000",
                 "191000",
-                "192000"
+                "192000",
+                "193000"
             ],
-            "total_generators": 15,
+            "total_generators": 16,
             "unique_generators": [
                 "核三Gas2"
             ]
         }
     ],
-    "generated_at": "2026-12-23 19:32:04"
+    "generated_at": "2026-12-23 19:42:03"
 }
