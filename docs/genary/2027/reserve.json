@@ -1,0 +1,15 @@
+[
+    {
+        "date": "2026-12-30",
+        "real_load": 30679.9,
+        "real_supply": 36002,
+        "real_reserve_cap": 17.35
+    },
+    {
+        "date": "2026-12-31",
+        "load_low": 25679,
+        "load_high": 30480.9,
+        "supply_predict": 40038.1,
+        "comment": "115.12.31(四)23:50更新"
+    }
+]
